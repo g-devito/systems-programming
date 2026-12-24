@@ -1,11 +1,10 @@
-#include <stdio.h>
 #include <stdlib.h>
+#include "greet.h"
 
 int main(int argc, char **argv) {
   const char *name = argc > 1 ? argv[1] : getenv("GREETING");
 
-  if (!name)
-    name = "World";
-  printf("Hello, %s!", name);
+  greet(name);
+
   return 0;
 }

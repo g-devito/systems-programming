@@ -5,20 +5,20 @@ Full text: [systems-engineering-roadmap.md](systems-engineering-roadmap.md). To 
 
 ## 0 · Toolchain checkpoint
 
-- [ ] Set up your environment
-- [ ] Run a program from the shell
-- [ ] Follow an environment variable
-- [ ] Compile and link
+- [x] Set up your environment
+- [x] Run a program from the shell
+- [x] Follow an environment variable
+- [x] Compile and link
 - [ ] Read compiler diagnostics
 - [ ] Step through a bug
-- [ ] Automate the build
-- [ ] Save a working version with Git
+- [x] Automate the build
+- [x] Save a working version with Git
 
 ## 1 · Foundation (74 exercises)
 
 ### Unix command-line utilities in C
 
-- [ ] Exercise 1 · Implement `echo` using `argc` and `argv` in C
+- [x] Exercise 1 · Implement `echo` using `argc` and `argv` in C
 - [ ] Exercise 2 · Write regression tests and debug the `say` command
 - [ ] Exercise 3 · Implement `cat` with standard input and output
 - [ ] Exercise 4 · Implement `wc` with a word-counting state machine

@@ -1,7 +1,7 @@
 # Progress
 
 My path through the [Open Systems Engineering Roadmap](https://oser.cc/): Foundation, then Networking, then OS and Kernels.
-Full text: [systems-engineering-roadmap.md](docs/systems-engineering-roadmap.md). To tick a box, change `[ ]` to `[x]`.
+Full text: [systems-engineering-roadmap.md](systems-engineering-roadmap.md). To tick a box, change `[ ]` to `[x]`.
 
 ## 0 · Toolchain checkpoint
 

@@ -12,21 +12,21 @@ systems programming learned through practical projects, mostly in C.
 2. **Specializations**: OS and kernels, networking, distributed systems, performance,
    computer architecture, languages and runtimes, databases
 
-My path and checklist: [PROGRESS.md](PROGRESS.md).
+My path and checklist: [PROGRESS.md](docs/PROGRESS.md).
 
 ## Layout
 
 One directory per roadmap project, one subdirectory per exercise, added as I get there:
 
 ```
-toolchain/              environment checkpoint
-unix-utilities/echo/    first exercise
+dev_toolchain/            environment checkpoint
+foundations/utils/say/    first two exercises
 ```
 
 ## Build
 
 ```
-cc -std=c17 -Wall -Wextra -g -fsanitize=address,undefined main.c -o main.out
+cd foundations/utils/say && make test
 ```
 
 ## Credits

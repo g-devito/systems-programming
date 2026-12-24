@@ -12,6 +12,8 @@ systems programming learned through practical projects, mostly in C.
 2. **Specializations**: OS and kernels, networking, distributed systems, performance,
    computer architecture, languages and runtimes, databases
 
+My path and checklist: [PROGRESS.md](PROGRESS.md).
+
 ## Layout
 
 One directory per roadmap project, one subdirectory per exercise, added as I get there:
@@ -30,4 +32,5 @@ cc -std=c17 -Wall -Wextra -g -fsanitize=address,undefined main.c -o main.out
 ## Credits
 
 Exercises come from [OSER](https://github.com/sampsn/oser) by Gabriel Sampson and
-contributors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The code here is my own.
+contributors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [docs/](docs/) holds an
+unmodified copy of the roadmap; linked third-party material keeps its own terms. The code here is my own.

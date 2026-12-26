@@ -1,5 +1,5 @@
 CC = cc
-CFLAGS = -std=c17 -Wall -Wextra -O0 -g
+CFLAGS = -std=c17 -Wall -Wextra -O0 -g -fsanitize=address,undefined
 
 build/say: build/say.o
 	$(CC) $(CFLAGS) build/say.o -o build/say

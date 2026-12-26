@@ -20,7 +20,7 @@ Full text: [systems-engineering-roadmap.md](systems-engineering-roadmap.md). To 
 
 - [x] Exercise 1 · Implement `echo` using `argc` and `argv` in C
 - [ ] Exercise 2 · Write regression tests and debug the `say` command
-- [ ] Exercise 3 · Implement `cat` with standard input and output
+- [x] Exercise 3 · Implement `cat` with standard input and output
 - [ ] Exercise 4 · Implement `wc` with a word-counting state machine
 - [ ] Exercise 5 · Implement `hexdump` with hexadecimal byte formatting
 - [ ] Exercise 6 · Implement `head` with buffered file input

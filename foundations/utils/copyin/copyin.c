@@ -1,8 +1,8 @@
 #include <stdio.h>
 
-int main(/* int argc, char **argv */) {
-
+int main(void) {
   int c;
+
   while ((c = getchar()) != EOF) {
     putchar(c);
 
